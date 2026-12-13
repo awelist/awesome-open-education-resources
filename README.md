@@ -60,6 +60,7 @@ Frameworks, tools, and platforms designed to publish, remix, and correctly licen
 
 ### OER Authoring Platforms
 
+- [eXeLearning](https://exelearning.net/) — Open-source authoring tool for creating and publishing reusable open educational resources as HTML, SCORM, and EPUB.
 - [Pressbooks](https://github.com/pressbooks/pressbooks) — Open-source book creation software optimized for publishing accessible, multi-format open textbooks.
 
 ## Related Awesome Lists
