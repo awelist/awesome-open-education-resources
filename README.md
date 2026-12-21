@@ -32,6 +32,7 @@ Platforms hosting peer-reviewed, open-access digital textbooks and modular learn
 - [Open Textbook Library](https://open.umn.edu/opentextbooks) — Comprehensive catalog of open textbooks reviewed by faculty across higher education institutions.
 - [LibreTexts](https://libretexts.org/) — Multi-institutional collaborative platform developing open-access educational resources and interactive textbooks.
 - [BCcampus OpenEd](https://open.bccampus.ca/) — Curated collection of open textbooks aligned with post-secondary course offerings and vocational trades.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Open-access (CC-BY-4.0) health and clinical reference platform offering 60 clinical calculators, 52 evidence-based specialty quizzes, 5 installable clinical skills, and transparent methodology centers in 15 languages.
 
 ## Open Courseware (OCW) Platforms
 
