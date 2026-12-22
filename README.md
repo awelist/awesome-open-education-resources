@@ -32,6 +32,7 @@ Platforms hosting peer-reviewed, open-access digital textbooks and modular learn
 - [Open Textbook Library](https://open.umn.edu/opentextbooks) — Comprehensive catalog of open textbooks reviewed by faculty across higher education institutions.
 - [LibreTexts](https://libretexts.org/) — Multi-institutional collaborative platform developing open-access educational resources and interactive textbooks.
 - [BCcampus OpenEd](https://open.bccampus.ca/) — Curated collection of open textbooks aligned with post-secondary course offerings and vocational trades.
+- [JLPT Read](https://jlptread.com/words/furigana) — Free, no-login Japanese learning tools (morphological furigana converter, KanjiVG stroke-order animations, printable kana/kanji PDF worksheets, and kana charts) paired with JLPT N5–N1 graded reading.
 
 ## Open Courseware (OCW) Platforms
 
